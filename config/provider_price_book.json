@@ -1,0 +1,109 @@
+{
+  "version": "2026-03-10-openai-standard",
+  "source_url": "https://developers.openai.com/api/docs/pricing",
+  "source_notes": [
+    "Snapshot captured from the OpenAI API pricing page on 2026-03-10.",
+    "Standard processing tier prices per 1M tokens."
+  ],
+  "benchmark_defaults": [
+    {
+      "route_type": "chat",
+      "provider_id": "openai",
+      "model": "gpt-4o-mini",
+      "pricing_mode": "prompt_completion"
+    },
+    {
+      "route_type": "vision",
+      "provider_id": "openai",
+      "model": "gpt-4o-mini",
+      "pricing_mode": "prompt_completion"
+    },
+    {
+      "route_type": "perception",
+      "provider_id": "openai",
+      "model": "gpt-4o-mini",
+      "pricing_mode": "output_only"
+    },
+    {
+      "route_type": "tokenlane",
+      "provider_id": "openai",
+      "model": "gpt-4o-mini",
+      "pricing_mode": "output_only"
+    },
+    {
+      "route_type": "inference",
+      "provider_id": "openai",
+      "model": "gpt-4o-mini",
+      "pricing_mode": "output_only"
+    },
+    {
+      "route_type": "embedding",
+      "provider_id": "openai",
+      "model": "text-embedding-3-small",
+      "pricing_mode": "prompt_only"
+    }
+  ],
+  "entries": [
+    {
+      "provider_id": "openai",
+      "model": "gpt-5-chat-latest",
+      "route_type": "chat",
+      "input_per_million_tokens": 1.25,
+      "output_per_million_tokens": 10.0
+    },
+    {
+      "provider_id": "openai",
+      "model": "gpt-4.1",
+      "route_type": "chat",
+      "input_per_million_tokens": 2.0,
+      "output_per_million_tokens": 8.0
+    },
+    {
+      "provider_id": "openai",
+      "model": "gpt-4.1-mini",
+      "route_type": "chat",
+      "input_per_million_tokens": 0.4,
+      "output_per_million_tokens": 1.6
+    },
+    {
+      "provider_id": "openai",
+      "model": "gpt-4o",
+      "route_type": "chat",
+      "input_per_million_tokens": 2.5,
+      "output_per_million_tokens": 10.0
+    },
+    {
+      "provider_id": "openai",
+      "model": "gpt-4o-mini",
+      "route_type": "chat",
+      "input_per_million_tokens": 0.15,
+      "output_per_million_tokens": 0.6
+    },
+    {
+      "provider_id": "openai",
+      "model": "codex-mini-latest",
+      "route_type": "chat",
+      "input_per_million_tokens": 1.5,
+      "output_per_million_tokens": 6.0
+    },
+    {
+      "provider_id": "openai",
+      "model": "gpt-4o-mini-realtime-preview",
+      "route_type": "chat",
+      "input_per_million_tokens": 0.6,
+      "output_per_million_tokens": 2.4
+    },
+    {
+      "provider_id": "openai",
+      "model": "text-embedding-3-large",
+      "route_type": "embedding",
+      "input_per_million_tokens": 0.13
+    },
+    {
+      "provider_id": "openai",
+      "model": "text-embedding-3-small",
+      "route_type": "embedding",
+      "input_per_million_tokens": 0.02
+    }
+  ]
+}
